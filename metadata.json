@@ -1,0 +1,6 @@
+{
+  "name": "Design Amigo",
+  "description": "An interactive, gamified learning platform teaching UI/UX and graphic design fundamentals through bite-sized, hands-on challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
